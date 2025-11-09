@@ -1,0 +1,24 @@
+1. Scalar variable
+    ${Var}
+    ${Username}
+    Holds a single value
+
+2.  List Variable
+    @{Var}
+    @{credentials}
+    Holds multiple value
+
+3. Dictionary variable
+    &{var}
+    &{Login}
+    Holds a key-value pair
+
+ 4. Environment Variable
+    %{env-var}
+    %{execdir}
+
+   to hide username password from script, open terminal
+   $env:SAUCE_USER="standard_user"
+   $env:SAUCE_PASS="secret_sauce"
+
+

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.5 on win32)" generated="2025-10-25T12:09:03.781507" rpa="false" schemaversion="5">
+<suite id="s1" name="Testframework" source="C:\Users\HP\Desktop\Robot_framework\End2End\tests\testframework.robot">
+<test id="s1-t1" name="Verify Successful Login" line="8">
+<kw name="Headless Incognito example" owner="keywords">
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2025-10-25T12:09:05.032187" level="INFO">${chrome_options} = &lt;selenium.webdriver.chrome.options.Options object at 0x000001B9DEC2A510&gt;</msg>
+<var>${chrome_options}</var>
+<arg>sys.modules['selenium.webdriver'].ChromeOptions()</arg>
+<arg>sys, selenium.webdriver</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2025-10-25T12:09:05.030277" elapsed="0.005345"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${chrome_options}</arg>
+<arg>add_argument</arg>
+<arg>--incognito</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2025-10-25T12:09:05.036187" elapsed="0.000784"/>
+</kw>
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-10-25T12:09:05.038607" level="INFO">Opening browser 'Chrome' to base url 'https://www.saucedemo.com'.</msg>
+<arg>${url}</arg>
+<arg>${BROWSER}</arg>
+<arg>options=${chrome_options}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-10-25T12:09:05.037501" elapsed="2.643672"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-10-25T12:09:09.682375" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-10-25T12:09:07.681539" elapsed="2.001302"/>
+</kw>
+<status status="PASS" start="2025-10-25T12:09:05.025669" elapsed="4.657529"/>
+</kw>
+<kw name="Login With Valid Credentials" owner="keywords">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-10-25T12:09:09.685874" level="INFO">Typing text 'standard_user' into text field 'id:user-name'.</msg>
+<arg>id:user-name</arg>
+<arg>${USER}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-25T12:09:09.684797" elapsed="0.353508"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-10-25T12:09:10.039726" level="INFO">Typing text 'secret_sauce' into text field 'id:password'.</msg>
+<arg>id:password</arg>
+<arg>${PASS}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-25T12:09:10.038909" elapsed="0.213329"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-10-25T12:09:10.253436" level="INFO">Clicking button 'id:login-button'.</msg>
+<arg>id:login-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-25T12:09:10.252739" elapsed="0.214800"/>
+</kw>
+<status status="PASS" start="2025-10-25T12:09:09.683833" elapsed="0.784216"/>
+</kw>
+<kw name="Page Should Contain Element" owner="SeleniumLibrary">
+<msg time="2025-10-25T12:09:10.493881" level="INFO">Current page contains element 'class:inventory_list'.</msg>
+<arg>class:inventory_list</arg>
+<doc>Verifies that element ``locator`` is found on the current page.</doc>
+<status status="PASS" start="2025-10-25T12:09:10.468856" elapsed="0.025464"/>
+</kw>
+<status status="PASS" start="2025-10-25T12:09:05.023315" elapsed="5.471528"/>
+</test>
+<status status="PASS" start="2025-10-25T12:09:03.806937" elapsed="6.689700"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Testframework" id="s1" pass="1" fail="0" skip="0">Testframework</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
